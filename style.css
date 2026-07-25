@@ -1,5 +1,7 @@
 body {
   background-image: url(https://img.magnific.com/free-vector/set-torii-gates-water_52683-44986.jpg?semt=ais_hybrid&w=740&q=80);
+  background-size: cover;
+  background-repeat: no-repeat;
 }
 h1,
 h2 {
