@@ -24,3 +24,16 @@ h3 {
   text-transform: capitalize;
   text-align: center;
 }
+.dichuot:hover {
+  opacity: 1;
+}
+#ttlh:active {
+  opacity: 1;
+  font-size: 40px;
+}
+a:link {
+  color: blue;
+}
+a:visited {
+  color: red;
+}
